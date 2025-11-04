@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653602214634",
+    "project_id": "fir-foodrecipeapp",
+    "storage_bucket": "fir-foodrecipeapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653602214634:android:02e5c6e7b65a8c9ff8bd93",
+        "android_client_info": {
+          "package_name": "com.example.food_recipe_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzhGUwpIUafyvu5CFBwi_1eFQOMbP_HKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
